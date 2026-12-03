@@ -33,7 +33,7 @@
 
 <a href="https://maite-willinski.github.io"><img src="https://raw.githubusercontent.com/Maite-Willinski/Maite-Willinski.github.io/main/img/foto_redonda.png" alt="Foto de Maite" width="130"/></a>
 
-<sub><i>Web hecha a mano con HTML y CSS, con mis prácticas de ASIR documentadas paso a paso</i></sub>
+<sub><i>Web hecha a mano con HTML, CSS y JavaScript, con una red de nodos animada, una terminal interactiva y mis prácticas de ASIR documentadas paso a paso</i></sub>
 
 </div>
 
