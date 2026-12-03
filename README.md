@@ -23,7 +23,7 @@
 - ✿ Me gusta entender la tecnología desde dos lados: la **infraestructura** que hace que todo funcione y las **interfaces** con las que trabajan las personas.
 
 > [!TIP]
-> **Busco prácticas duales ♡** · unas 300 horas a partir de **febrero/marzo de 2027** en administración de sistemas, redes o soporte técnico.
+> **Busco prácticas duales ♡** · unas 160 horas a partir de **febrero/marzo de 2027** en administración de sistemas, redes o soporte técnico.
 
 <p align="center">˚ ༘ ♡ ⋆｡˚ ❀ ˚｡⋆ ♡ ༘ ˚</p>
 
